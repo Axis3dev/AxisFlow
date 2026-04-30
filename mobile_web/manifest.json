@@ -1,0 +1,8 @@
+{
+  "name": "AxisFlow Mobile",
+  "short_name": "AxisFlow",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0B0F14",
+  "theme_color": "#FF7A1A"
+}
