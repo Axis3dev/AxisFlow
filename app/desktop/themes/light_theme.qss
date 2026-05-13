@@ -1,0 +1,5 @@
+QWidget { background: #f7f9fc; color: #1f2937; font-family: 'Segoe UI'; font-size: 10pt; }
+QPushButton { background: #2563eb; color: white; border-radius: 8px; padding: 8px 12px; }
+QPushButton:hover { background: #1d4ed8; }
+QLineEdit, QComboBox, QTextEdit, QTableWidget { background: white; border: 1px solid #d1d5db; border-radius: 8px; padding: 6px; }
+QGroupBox { border: 1px solid #e5e7eb; border-radius: 12px; margin-top: 10px; padding: 10px; }
