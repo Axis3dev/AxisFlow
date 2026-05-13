@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.db
+*.sqlite
+.env
+app/storage/exports/*
+app/storage/backups/*
+app/storage/quotes/*.pdf
+*.log
+*.tmp
